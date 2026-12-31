@@ -49,6 +49,10 @@ Signup or Login to [Picovoice Console](https://console.picovoice.ai/) to get you
 
 This package is intended to be used via the Arduino Library Manager.
 
+## Libraries and Contexts
+
+To get library and context files to use with this demo please contact picovoice at https://picovoice.ai/contact.
+
 ## Example
 
 The library comes with an example that can be used as a starting point to quickly get started with the library.
